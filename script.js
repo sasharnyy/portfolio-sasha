@@ -1,5 +1,3 @@
-/* script.js — Sasha Ranya Portfolio */
-
 /* CUSTOM CURSOR */
 const cursor = document.getElementById('cursor');
 
